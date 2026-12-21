@@ -7,7 +7,7 @@ on:
 
 jobs:
   plugin-cd:
-    uses:  outoftheboxplugins/BuildMachines/.github/workflows/release-to-github.yml@master
+    uses:  outoftheboxplugins/BuildMachines/.github/workflows/release-to-github.yml@47f3c785b1c71c2b65a39a8446810c29cff4baa3 # master
     with:
       plugin_name: Tolgee
       exclude_patterns: "-x \".github/*\" -x \".git/*\" -x \".gitignore\" -x \".gitattributes\""
